@@ -1,0 +1,68 @@
+[project]
+site_name = "ROBLOX - Error_code wiki"
+site_url = "https://roxyzzsky.github.io/Error-code-wiki/"
+site_author = "Roxyzzstars"
+site_description = "The official Wiki for the game ERROR_CODE on Roblox. ..."
+copyright = "Copyright &copy; 2026 | Studio Insanity"
+
+extra_css = ["stylesheets/extra.css", "stylesheets/admonitions.css"]
+
+extra_javascript = [
+  "page_js/page_lock.js",
+  "page_js/theme_switch.js",
+  "page_js/creditor.js"
+]
+
+not_in_nav = """
+page_locked.md
+Roxy.md
+hemorrhage.md
+adrenaline.md
+"""
+
+[project.theme.palette]
+scheme = "slate"
+
+[project.theme]
+primary = "custom"
+font.text = "Inter"
+logo = "assets/site_internal/studioinsanity.png"
+favicon = "assets/site_internal/studioinsanity.png"
+features = ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "toc.integrate", "content.code.copy", "content.tabs.link", "content.tabs.sticky"]
+
+[project.theme.icon]
+logo = "fontawesome/solid/database"
+
+[project.extra]
+  generator = false
+
+[project.markdown_extensions]
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.md_in_html]
+
+[project.markdown_extensions.pymdownx.critic]
+[project.markdown_extensions.pymdownx.caret]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.pymdownx.mark]
+[project.markdown_extensions.pymdownx.tilde]
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+[project.markdown_extensions.pymdownx.blocks.caption]
+[project.markdown_extensions.pymdownx.details]
+
+[project.markdown_extensions.pymdownx.emoji]
+emoji_generator = "zensical.extensions.emoji.to_svg"
+emoji_index = "zensical.extensions.emoji.twemoji"
+options.custom_icons = ["overrides/.icons"]
+
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+line_spans = "__span"
+pygments_lang_class = true
+
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true

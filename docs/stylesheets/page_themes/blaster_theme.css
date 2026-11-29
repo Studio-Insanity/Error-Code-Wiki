@@ -5,10 +5,12 @@
 body.blaster-theme {
     --md-hue: 30;
     --md-primary-fg-color: #00a15e7a;
-    --md-accent-fg-color: #006828;
+    --md-accent-fg-color: #03aa43;
     --md-footer-bg-color: #000;
     --md-footer-bg-color--dark: #000;
     --md-default-bg-color: #001d01;
+    --md-default-bg-color: #001d0d;
+    --md-accent-fg-color--transparent: #39e6561a;
 
     color: #4fd687;
     background: #000;
@@ -139,6 +141,5 @@ body.blaster-theme .infobox-table td {
 
 /* Admonitions */
 body.blaster-theme .admonition {
-    background-color: #00000000;
     color: #2ac283;
 }

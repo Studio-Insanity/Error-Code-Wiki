@@ -4,10 +4,12 @@
 body.soleil-theme {
     --md-hue: 30;
     --md-primary-fg-color: #060b3b7a;
-    --md-accent-fg-color: #120a3d;
+    --md-accent-fg-color: #533dcf;
     --md-footer-bg-color: #000;
     --md-footer-bg-color--dark: #000;
     --md-default-bg-color: #1c001d;
+    --md-default-bg-color: #06001d;
+    --md-accent-fg-color--transparent: #7866df27;
 
     color: #201777;
     background: #000;
@@ -138,6 +140,5 @@ body.soleil-theme .infobox-table td {
 
 /* Admonitions */
 body.soleil-theme .admonition {
-    background-color: #00000000;
     color: #2a34c2;
 }

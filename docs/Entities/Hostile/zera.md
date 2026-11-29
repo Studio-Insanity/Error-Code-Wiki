@@ -10,7 +10,7 @@ status: WIP
 <div data-page-theme="zera"></div>
 
 !!! pagewip "WIP Page"
-    **This page is marked as WIP, meaning that changes may happen to this page every once in a while and that content may not be final.**
+    **This page is marked as Work In Progress, meaning that changes may happen to this page every once in a while and that content may not be final.**
 
 <aside class="character-infobox">
 

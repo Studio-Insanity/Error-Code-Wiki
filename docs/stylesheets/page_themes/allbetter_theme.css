@@ -4,10 +4,11 @@
 body.allbetter-theme {
     --md-hue: 30;
     --md-primary-fg-color: #1000a17a;
-    --md-accent-fg-color: #240068;
+    --md-accent-fg-color: #4c13b6;
     --md-footer-bg-color: #000;
     --md-footer-bg-color--dark: #000;
     --md-default-bg-color: #0f001d;
+    --md-accent-fg-color--transparent: #393ce61a;
 
     color: #734fd6;
     background: #000;
@@ -138,6 +139,5 @@ body.allbetter-theme .infobox-table td {
 
 /* Admonitions */
 body.allbetter-theme .admonition {
-    background-color: #00000000;
     color: #6c2ac2;
 }

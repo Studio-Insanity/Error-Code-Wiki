@@ -4,10 +4,12 @@
 body.xhase-theme {
     --md-hue: 30;
     --md-primary-fg-color: #a100007a;
-    --md-accent-fg-color: #680000;
+    --md-accent-fg-color: #960a0a;
     --md-footer-bg-color: #000;
     --md-footer-bg-color--dark: #000;
     --md-default-bg-color: #1d0000;
+    --md-default-bg-color: #001d00;
+    --md-accent-fg-color--transparent: #e639391a;
 
     color: #d64f4f;
     background: #000;
@@ -138,6 +140,5 @@ body.xhase-theme .infobox-table td {
 
 /* Admonitions */
 body.xhase-theme .admonition {
-    background-color: #00000000;
     color: #c22a2a;
 }
