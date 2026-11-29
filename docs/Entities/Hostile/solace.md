@@ -18,7 +18,7 @@ status: WIP
 
   <img
     class="infobox-image"
-    src="../../../assets/site_internal/Solace_render.png"
+    src="../../assets/site_internal/Solace_render.png"
     alt="Solace character"
 >
 
