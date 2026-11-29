@@ -1,0 +1,124 @@
+:root  > * {
+  --md-primary-fg-color:        #9b2525;
+  --md-primary-fg-color--light: #ECB7B7;
+  --md-primary-fg-color--dark:  #ff0011;
+  --md-accent-fg-color:         #ee3b3b;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 2; 
+  --md-primary-fg-color:        #b82c2c;
+  --md-primary-fg-color--light: #ECB7B7;
+  --md-primary-fg-color--dark:  #ff0011;
+}
+
+body.md-nav__link {
+  --md-default-bg-color: #00000000;
+}
+
+body p{
+  font-family: sans-serif;
+  font-weight: normal;
+  color: #a5a5a5;
+}
+
+/* Sillies */
+
+.video-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 0%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.video-container iframe {
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none; /* prevents clicking */
+}
+
+/* Custom page status icons */
+.md-status--WIP::after {
+    background-color: #ff5e003a;
+    border-radius: 0.2rem;
+    color: rgba(255, 95, 21, 0.692);
+    content: "WIP";
+    font-size: 0.5rem;
+    height: auto;       
+    padding: 0.1rem;
+    -webkit-mask-image: none;
+    width: auto;
+}
+
+/* Character information box */
+.character-infobox {
+    float: right;
+    width: 360px;
+    max-width: 45%;
+    margin: 0 0 24px 24px;
+
+    background: #414141;
+    border: 2px solid #ffffff;
+    color: white;
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Character name */
+.infobox-title {
+    text-align: center;
+    font-size: 0.5rem;
+    margin: 10px 0;
+    color: white;
+}
+
+/* Character image */
+.infobox-image {
+    display: block;
+    width: 70%;
+    height: auto;
+    margin: 12px auto;
+}
+
+/* Short description */
+.infobox-description {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #ffffff;
+}
+
+/* Section headings */
+.infobox-section {
+    background: #979797;
+    padding: 7px 10px;
+    font-weight: bold;
+}
+
+/* Information tables */
+.infobox-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+}
+
+.infobox-table th,
+.infobox-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #ffffff;
+    text-align: left;
+}
+
+.infobox-table th {
+    width: 45%;
+    font-weight: bold;
+}
+
+.infobox-table td {
+    color: #ffffff;
+}
