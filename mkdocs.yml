@@ -30,15 +30,20 @@ theme:
 not_in_nav: | ## Pages that should be hidden
   page_locked.md
   Roxy.md
+  hemorrhage.md
+  adrenaline.md
+
+extra:
+  generator: false
 
 extra_css:
   - stylesheets/extra.css
-  - stylesheets/entitythemes.css
   - stylesheets/admonitions.css
 
 extra_javascript:
   - page_js/page_lock.js
   - page_js/theme_switch.js
+  - page_js/creditor.js
 
 markdown_extensions:
   - pymdownx.critic

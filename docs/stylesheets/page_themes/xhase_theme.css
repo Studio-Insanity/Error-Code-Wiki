@@ -1,0 +1,124 @@
+/* Xhase */
+
+/* Special page theme */
+body.xhase-theme {
+    --md-hue:30;
+    --md-primary-fg-color: #a10000;   /* Mainly the topbar */
+    --md-accent-fg-color: #680000;    /* Accent color */
+    --md-footer-bg-color: #000;        /* Page footer */
+    --md-footer-bg-color--dark: #000; /* Page footer */
+    --md-default-bg-color: #1d0000;    /* Page background - usually really bright */
+    color: #d64f4f;                   /* Default text */
+}
+
+/* Page h1 */
+body.xhase-theme h1 {
+    color: #ff0000;
+}
+
+/* Page text */
+body.xhase-theme p {
+    color: #a82121;
+}
+
+/* Page text hover */
+/*
+body.xhase-theme p:hover {
+    color: #ff3333;
+} 
+*/
+/* Navigation links | Sidebar */
+body.xhase-theme .md-nav__link {
+    color: #c90000;
+    --md-default-bg-color: #00000000;
+}
+body.xhase-theme .md-nav__link:hover {
+     color: #ff3333;
+}
+.md-nav__link--active {
+  color: #c90000;
+  font-weight: bold;
+}
+
+/* Code blocks, tables, etc. */
+body.xhase-theme pre,
+body.xhase-theme code {
+    background-color: #5500005d;
+    color: #c22a2a;
+}
+
+/* Entity Information box */
+body.xhase-theme .character-infobox {
+    float: right;
+    width: 280px;
+    max-width: 42%;
+    margin: 0 0 24px 24px;
+
+    background: #310202;
+    border: 2px solid #b41d1d;
+    color: rgb(190, 53, 53);
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Character name */
+body.xhase-theme .infobox-title {
+    text-align: center;
+    font-size: 2rem;
+    margin: 12px 0;
+    color: rgb(238, 114, 114);
+}
+
+/* Character image */
+body.xhase-theme .infobox-image {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 12px auto;
+}
+
+/* Short description */
+body.xhase-theme .infobox-description {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #000000;
+}
+
+/* Section headings */
+body.xhase-theme .infobox-section {
+    background: #7c1212;
+    padding: 7px 10px;
+    font-weight: bold;
+}
+
+/* Information tables */
+body.xhase-theme .infobox-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+}
+
+body.xhase-theme .infobox-table th,
+body.xhase-theme .infobox-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #8b2424;
+    text-align: left;
+}
+
+body.xhase-theme .infobox-table th {
+    width: 45%;
+    font-weight: bold;
+}
+
+body.xhase-theme .infobox-table td {
+    color: #f75353;
+}
+
+/* Admonitions */
+body.xhase-theme .admonition {
+    background-color: #00000000;
+    color: #c22a2a;
+}

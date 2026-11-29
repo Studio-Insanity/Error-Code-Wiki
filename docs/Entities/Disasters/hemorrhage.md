@@ -2,10 +2,13 @@
 hide:
   - footer
 extra:
-  hemorrhage_theme: true
-  special_theme: true
+  #special_theme: true
+  page_locked: true
 status: WIP
 ---
+
+<meta name="page-theme" content="hemorrhage">
+<div data-page-theme="hemorrhage"></div>
 
 !!! pagewip "WIP Page"
     **This page is marked as WIP, meaning that changes may happen to this page every once in a while and that content may not be final.**
@@ -62,3 +65,5 @@ Aw hell naw WHAT HAVE YOU DONE!?
   </table>
 
 </aside>
+
+## Testing meow meow
