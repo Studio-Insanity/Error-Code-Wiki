@@ -52,3 +52,73 @@ body p{
     -webkit-mask-image: none;
     width: auto;
 }
+
+/* Character information box */
+.character-infobox {
+    float: right;
+    width: 280px;
+    max-width: 42%;
+    margin: 0 0 24px 24px;
+
+    background: #414141;
+    border: 2px solid #ffffff;
+    color: white;
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Character name */
+.infobox-title {
+    text-align: center;
+    font-size: 2rem;
+    margin: 12px 0;
+    color: white;
+}
+
+/* Character image */
+.infobox-image {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 12px auto;
+}
+
+/* Short description */
+.infobox-description {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #ffffff;
+}
+
+/* Section headings */
+.infobox-section {
+    background: #ffffff;
+    padding: 7px 10px;
+    font-weight: bold;
+}
+
+/* Information tables */
+.infobox-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+}
+
+.infobox-table th,
+.infobox-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #ffffff;
+    text-align: left;
+}
+
+.infobox-table th {
+    width: 45%;
+    font-weight: bold;
+}
+
+.infobox-table td {
+    color: #ffffff;
+}
