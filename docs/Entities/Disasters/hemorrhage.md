@@ -23,9 +23,9 @@ Aw hell naw WHAT HAVE YOU DONE!?
 
   <img
     class="infobox-image"
-    src="..\..\assets\site_internal\Xhase_renderr.png"
-    alt="Husk character"
-  >
+    src="../../../assets/site_internal/Xhase_renderr.png"
+    alt="Xhase character"
+>
 
   <div class="infobox-description">
     He is there?
