@@ -2,8 +2,8 @@
 hide:
   - footer
 site_description: >-
-  Okay did you seriously paste a manual link to this??
-title: Fucking dumbass
+  The entities you can find in the game
+title: Entities
 ---
 
 <!-- <meta name="page_locked" content="true"> Lock the page :3 -->

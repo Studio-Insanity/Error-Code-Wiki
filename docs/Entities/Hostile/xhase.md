@@ -18,7 +18,7 @@ status: WIP
 
   <img
     class="infobox-image"
-    src="../../../assets/site_internal/Xhase_renderr.png"
+    src="../../../assets/site_internal/Xhase_render.png"
     alt="Xhase character"
 >
 
@@ -62,4 +62,4 @@ status: WIP
 
 </aside>
 
-## Xhase
+## Origin

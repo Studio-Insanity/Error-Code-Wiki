@@ -56,8 +56,8 @@ body p{
 /* Character information box */
 .character-infobox {
     float: right;
-    width: 280px;
-    max-width: 42%;
+    width: 360px;
+    max-width: 45%;
     margin: 0 0 24px 24px;
 
     background: #414141;
@@ -71,15 +71,15 @@ body p{
 /* Character name */
 .infobox-title {
     text-align: center;
-    font-size: 2rem;
-    margin: 12px 0;
+    font-size: 0.5rem;
+    margin: 10px 0;
     color: white;
 }
 
 /* Character image */
 .infobox-image {
     display: block;
-    width: 90%;
+    width: 70%;
     height: auto;
     margin: 12px auto;
 }

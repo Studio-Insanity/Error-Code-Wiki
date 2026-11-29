@@ -1,0 +1,143 @@
+/* All Better */
+
+/* Special page theme */
+body.allbetter-theme {
+    --md-hue: 30;
+    --md-primary-fg-color: #1000a17a;
+    --md-accent-fg-color: #240068;
+    --md-footer-bg-color: #000;
+    --md-footer-bg-color--dark: #000;
+    --md-default-bg-color: #0f001d;
+
+    color: #734fd6;
+    background: #000;
+}
+
+body.allbetter-theme::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(29, 0, 0, 0.733),
+            rgba(0, 0, 0, 0.95)
+        ),
+        /*url("https://tr.rbxcdn.com/180DAY-c24d004952b0f1ee09d80081c6a49ce5/768/432/Image/Webp/noFilter");*/;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Page h1 */
+body.allbetter-theme h1 {
+    color: #6200ff;
+}
+
+/* Page text */
+body.allbetter-theme p {
+    color: #3521a8;
+}
+
+/* Page text hover */
+/*
+body.allbetter-theme p:hover {
+    color: #ff3333;
+} 
+*/
+/* Navigation links | Sidebar */
+body.allbetter-theme .md-nav__link {
+    color: #3c00c9;
+    --md-default-bg-color: #00000000;
+}
+body.allbetter-theme .md-nav__link:hover {
+     color: #7a33ff;
+}
+.md-nav__link--active {
+  color: #4d00c9;
+  font-weight: bold;
+}
+
+/* Code blocks, tables, etc. */
+body.allbetter-theme pre,
+body.allbetter-theme code {
+    background-color: #1900555d;
+    color: #462ac2;
+}
+
+/* Entity Information box */
+body.allbetter-theme .character-infobox {
+    float: right;
+    margin: 0 0 24px 24px;
+
+    background: #120231;
+    border: 2px solid #341db4;
+    color: rgb(78, 53, 190);
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Character name */
+body.allbetter-theme .infobox-title {
+    text-align: center;
+    margin: 12px 0;
+    color: rgb(147, 114, 238);
+}
+
+/* Character image */
+body.allbetter-theme .infobox-image {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 12px auto;
+}
+
+/* Short description */
+body.allbetter-theme .infobox-description {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #000000;
+}
+
+/* Section headings */
+body.allbetter-theme .infobox-section {
+    background: #32127c;
+    padding: 7px 10px;
+    font-weight: bold;
+}
+
+/* Information tables */
+body.allbetter-theme .infobox-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+}
+
+body.allbetter-theme .infobox-table th,
+body.allbetter-theme .infobox-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #3f248b;
+    text-align: left;
+}
+
+body.allbetter-theme .infobox-table th {
+    width: 45%;
+    font-weight: bold;
+}
+
+body.allbetter-theme .infobox-table td {
+    color: #7f53f7;
+}
+
+/* Admonitions */
+body.allbetter-theme .admonition {
+    background-color: #00000000;
+    color: #6c2ac2;
+}

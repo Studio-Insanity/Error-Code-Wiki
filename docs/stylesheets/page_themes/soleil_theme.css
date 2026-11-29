@@ -1,0 +1,143 @@
+/* Soleil */
+
+/* Special page theme */
+body.soleil-theme {
+    --md-hue: 30;
+    --md-primary-fg-color: #060b3b7a;
+    --md-accent-fg-color: #120a3d;
+    --md-footer-bg-color: #000;
+    --md-footer-bg-color--dark: #000;
+    --md-default-bg-color: #1c001d;
+
+    color: #201777;
+    background: #000;
+}
+
+body.soleil-theme::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(18, 21, 70, 0.733),
+            rgba(56, 3, 34, 0.95)
+        ),
+        /*url("https://tr.rbxcdn.com/180DAY-3866e18642e5cac6b94c3a7dd85c982b/768/432/Image/Webp/noFilter");*/;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Page h1 */
+body.soleil-theme h1 {
+    color: #3700ff;
+}
+
+/* Page text */
+body.soleil-theme p {
+    color: #2321a8;
+}
+
+/* Page text hover */
+/*
+body.soleil-theme p:hover {
+    color: #ff3333;
+} 
+*/
+/* Navigation links | Sidebar */
+body.soleil-theme .md-nav__link {
+    color: #1400c9;
+    --md-default-bg-color: #00000000;
+}
+body.soleil-theme .md-nav__link:hover {
+     color: #2309b6;
+}
+.md-nav__link--active {
+  color: #0d00c9;
+  font-weight: bold;
+}
+
+/* Code blocks, tables, etc. */
+body.soleil-theme pre,
+body.soleil-theme code {
+    background-color: #1700555d;
+    color: #2908be;
+}
+
+/* Entity Information box */
+body.soleil-theme .character-infobox {
+    float: right;
+    margin: 0 0 24px 24px;
+
+    background: #0a013a;
+    border: 2px solid #271db4;
+    color: rgb(65, 55, 204);
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Character name */
+body.soleil-theme .infobox-title {
+    text-align: center;
+    margin: 12px 0;
+    color: rgb(56, 31, 168);
+}
+
+/* Character image */
+body.soleil-theme .infobox-image {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 12px auto;
+}
+
+/* Short description */
+body.soleil-theme .infobox-description {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #000000;
+}
+
+/* Section headings */
+body.soleil-theme .infobox-section {
+    background: #0a0222;
+    padding: 7px 10px;
+    font-weight: bold;
+}
+
+/* Information tables */
+body.soleil-theme .infobox-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+}
+
+body.soleil-theme .infobox-table th,
+body.soleil-theme .infobox-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #3a248b;
+    text-align: left;
+}
+
+body.soleil-theme .infobox-table th {
+    width: 45%;
+    font-weight: bold;
+}
+
+body.soleil-theme .infobox-table td {
+    color: #7153f7;
+}
+
+/* Admonitions */
+body.soleil-theme .admonition {
+    background-color: #00000000;
+    color: #2a34c2;
+}

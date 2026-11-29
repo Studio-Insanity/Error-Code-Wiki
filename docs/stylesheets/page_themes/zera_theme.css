@@ -1,0 +1,143 @@
+/* Zera */
+
+/* Special page theme */
+body.zera-theme {
+    --md-hue: 30;
+    --md-primary-fg-color: #6e00a17a;
+    --md-accent-fg-color: #3e0068;
+    --md-footer-bg-color: #000;
+    --md-footer-bg-color--dark: #000;
+    --md-default-bg-color: #1c001d;
+
+    color: #a04fd6;
+    background: #000;
+}
+
+body.zera-theme::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(68, 1, 110, 0.733),
+            rgba(0, 0, 0, 0.95)
+        ),
+        /*url("https://tr.rbxcdn.com/180DAY-c24d004952b0f1ee09d80081c6a49ce5/768/432/Image/Webp/noFilter");*/;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Page h1 */
+body.zera-theme h1 {
+    color: #8400ff;
+}
+
+/* Page text */
+body.zera-theme p {
+    color: #8d21a8;
+}
+
+/* Page text hover */
+/*
+body.zera-theme p:hover {
+    color: #ff3333;
+} 
+*/
+/* Navigation links | Sidebar */
+body.zera-theme .md-nav__link {
+    color: #9a00c9;
+    --md-default-bg-color: #00000000;
+}
+body.zera-theme .md-nav__link:hover {
+     color: #c533ff;
+}
+.md-nav__link--active {
+  color: #c900bf;
+  font-weight: bold;
+}
+
+/* Code blocks, tables, etc. */
+body.zera-theme pre,
+body.zera-theme code {
+    background-color: #5200555d;
+    color: #8a2ac2;
+}
+
+/* Entity Information box */
+body.zera-theme .character-infobox {
+    float: right;
+    margin: 0 0 24px 24px;
+
+    background: #1a0231;
+    border: 2px solid #a21db4;
+    color: rgb(158, 53, 190);
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Character name */
+body.zera-theme .infobox-title {
+    text-align: center;
+    margin: 12px 0;
+    color: rgb(192, 114, 238);
+}
+
+/* Character image */
+body.zera-theme .infobox-image {
+    display: block;
+    width: 90%;
+    height: auto;
+    margin: 12px auto;
+}
+
+/* Short description */
+body.zera-theme .infobox-description {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #000000;
+}
+
+/* Section headings */
+body.zera-theme .infobox-section {
+    background: #55127c;
+    padding: 7px 10px;
+    font-weight: bold;
+}
+
+/* Information tables */
+body.zera-theme .infobox-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+}
+
+body.zera-theme .infobox-table th,
+body.zera-theme .infobox-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #73248b;
+    text-align: left;
+}
+
+body.zera-theme .infobox-table th {
+    width: 45%;
+    font-weight: bold;
+}
+
+body.zera-theme .infobox-table td {
+    color: #a853f7;
+}
+
+/* Admonitions */
+body.zera-theme .admonition {
+    background-color: #00000000;
+    color: #b02ac2;
+}
