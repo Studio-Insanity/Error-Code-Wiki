@@ -38,3 +38,4 @@ This page is for listing the people that have contributed to our projects. The f
 
 === "Artists"
     - xjc_lm40 (arx)
+    - y1n
