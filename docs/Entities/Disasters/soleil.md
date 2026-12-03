@@ -18,7 +18,7 @@ status: WIP
 
   <img
     class="infobox-image"
-    src="../../assets/site_internal/Soleil_render.png"
+    src="../../assets/site_internal/entity_renders/Soleil_render.png"
     alt="Soleil character"
 >
 

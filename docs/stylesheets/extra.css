@@ -56,6 +56,20 @@ body p{
     width: auto;
 }
 
+/* Announcement bar */
+.md-banner {
+  background: linear-gradient(90deg, rgba(255, 140, 0, 0.377), rgba(255, 175, 70, 0.151));
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 146, 4, 0.856);
+}
+
+.md-banner a {
+  color: #fff;
+  text-decoration: underline;
+}
+
 /* Character information box */
 .character-infobox {
     float: right;
@@ -124,4 +138,14 @@ body p{
 
 .infobox-table td {
     color: #ffffff;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 768px) {
+    .character-infobox {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 24px 0;
+    }
 }

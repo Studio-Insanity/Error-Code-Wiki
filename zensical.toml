@@ -1,11 +1,38 @@
 [project]
 site_name = "ROBLOX - Error_code wiki"
-site_url = "https://roxyzzsky.github.io/Error-code-wiki/"
-site_author = "Roxyzzstars"
+site_url = "https://studio-insanity.github.io/Error-Code-Wiki/"
+site_author = "Studio-Insanity"
 site_description = "The official Wiki for the game ERROR_CODE on Roblox. ..."
-copyright = "Copyright &copy; 2026 | Studio Insanity"
+copyright = "Copyright &copy; 2026 | Studio-Insanity"
 
 extra_css = ["stylesheets/extra.css", "stylesheets/admonitions.css"]
+
+nav = [
+  { "Main Page" = [
+    "Error_Code_Wiki/index.md",
+    "Error_Code_Wiki/contribution.md",
+  ] },
+  { "Entities" = [
+    "Entities/index.md",
+      {"Disasters" = [
+        "Entities/Disasters/soleil.md",
+      ]},
+      {"Hostile" = [
+        "Entities/Hostile/blaster.md",
+        "Entities/Hostile/solace.md",
+        "Entities/Hostile/xhase.md",
+        "Entities/Hostile/zera.md",
+      ]},
+      {"Passive" = [
+        "Entities/Passive/allbetter.md",
+      ]}
+  ] },
+  { "Credits" = [
+    "Credits/game_credits.md",
+    "Credits/wiki_credits.md",
+    "Credits/wiki_staff.md"
+  ] },
+]
 
 extra_javascript = [
   "page_js/page_lock.js",
@@ -28,6 +55,7 @@ primary = "custom"
 font.text = "Inter"
 logo = "assets/site_internal/studioinsanity.png"
 favicon = "assets/site_internal/studioinsanity.png"
+custom_dir = "docs/theme_overrides"
 features = ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "toc.integrate", "content.code.copy", "content.tabs.link", "content.tabs.sticky"]
 
 [project.theme.icon]

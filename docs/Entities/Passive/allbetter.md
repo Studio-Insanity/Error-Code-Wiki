@@ -19,7 +19,7 @@ status: WIP
 
   <img
     class="infobox-image"
-    src="../../assets/site_internal/AllBetter_render.png"
+    src="../../assets/site_internal/entity_renders/AllBetter_render.png"
     alt="All Better character"
 >
 

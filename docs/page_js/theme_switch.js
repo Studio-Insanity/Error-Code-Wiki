@@ -23,7 +23,7 @@ document$.subscribe(function () {
     const siteRoot = new URL("../../../", document.baseURI);
 
     const themeURL = new URL(
-        `stylesheets/page_themes/${theme}_theme.css`,
+        `stylesheets/page_themes/entity_themes/${theme}_theme.css`,
         siteRoot
     );
 
