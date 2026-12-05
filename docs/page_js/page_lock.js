@@ -11,6 +11,6 @@ document$.subscribe(function () {
         document.body.innerHTML = "";
         document.body.appendChild(message);
 
-        setTimeout(() => window.location.href = "/Error-code-wiki/internal/page_locked/",10);
+        setTimeout(() => window.location.href = "/Error-Code-Wiki/internal/page_locked/",10);
     }
 });

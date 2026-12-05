@@ -3,7 +3,6 @@ hide:
   - footer
 extra:
   #special_theme: true
-  page_locked: true
 status: WIP
 ---
 

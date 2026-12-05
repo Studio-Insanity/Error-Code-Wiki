@@ -57,7 +57,7 @@ font.text = "Inter"
 logo = "assets/site_internal/studioinsanity.png"
 favicon = "assets/site_internal/studioinsanity.png"
 custom_dir = "docs/theme_overrides"
-features = ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "toc.integrate", "content.code.copy", "content.tabs.link", "content.tabs.sticky"]
+features = ["navigation.tabs", "navigation.top", "navigation.sections", "toc.integrate", "content.code.copy", "content.tabs.link", "content.tabs.sticky"]
 
 [project.theme.icon]
 logo = "fontawesome/solid/database"
