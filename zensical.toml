@@ -31,7 +31,7 @@ nav = [
     "Credits/game_credits.md",
     "Credits/wiki_credits.md",
     "Credits/wiki_staff.md"
-  ] },
+  ] }
 ]
 
 extra_javascript = [
@@ -45,6 +45,7 @@ page_locked.md
 Roxy.md
 hemorrhage.md
 adrenaline.md
+resources.md
 """
 
 [project.theme.palette]

@@ -62,4 +62,16 @@ status: WIP
 
 </aside>
 
-## Origin
+## Description
+
+## Gameplay
+
+## Lorebook Entry
+
+## Death Messages (?)
+
+## Gallery
+
+## Trivia
+
+## References
