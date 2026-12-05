@@ -1,8 +1,7 @@
 ---
 hide:
   - footer
-site_description: >-
-  How did you find this page???
+description: A guide to the elements we use, mainly for contributors
 ---
 
 # Page Resources
