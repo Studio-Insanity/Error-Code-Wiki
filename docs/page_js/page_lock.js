@@ -14,3 +14,4 @@ document$.subscribe(function () {
         setTimeout(() => window.location.href = "/Error-Code-Wiki/internal/page_locked/",10);
     }
 });
+// Please update
