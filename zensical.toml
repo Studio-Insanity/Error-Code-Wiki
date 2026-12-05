@@ -10,23 +10,26 @@ extra_css = ["stylesheets/extra.css", "stylesheets/admonitions.css"]
 nav = [
   { "Main Page" = [
     "index.md",
-    "contribution.md",
+    "contribution.md"
   ] },
-  { "Entities" = [
-    "Entities/index.md",
-      {"Disasters" = [
-        "Entities/Disasters/soleil.md",
-      ]},
-      {"Hostile" = [
-        "Entities/Hostile/blaster.md",
-        "Entities/Hostile/solace.md",
-        "Entities/Hostile/xhase.md",
-        "Entities/Hostile/zera.md",
-      ]},
-      {"Passive" = [
-        "Entities/Passive/allbetter.md",
-      ]}
+  { "ERROR_CODE" = [
+    "ERROR_CODE/index.md",
+    { "Entities" = [
+      "ERROR_CODE/Entities/index.md",
+        {"Disasters" = [
+          "ERROR_CODE/Entities/Disasters/soleil.md",
+        ]},
+        {"Hostile" = [
+          "ERROR_CODE/Entities/Hostile/blaster.md",
+          "ERROR_CODE/Entities/Hostile/solace.md",
+          "ERROR_CODE/Entities/Hostile/xhase.md",
+          "ERROR_CODE/Entities/Hostile/zera.md",
+        ]},
+        {"Passive" = [
+          "ERROR_CODE/Entities/Passive/allbetter.md",
+        ]}
   ] },
+  ]},
   { "Credits" = [
     "Credits/game_credits.md",
     "Credits/wiki_credits.md",

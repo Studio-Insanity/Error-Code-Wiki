@@ -6,24 +6,24 @@ extra:
 status: WIP
 ---
 
-<meta name="page-theme" content="xhase">
-<div data-page-theme="xhase"></div>
+<meta name="page-theme" content="solace">
+<div data-page-theme="solace"></div>
 
 !!! pagewip "WIP Page"
     **This page is marked as Work In Progress, meaning that changes may happen to this page every once in a while and that content may not be final.**
 
 <aside class="character-infobox">
 
-  <h2 class="infobox-title">Xhase</h2>
+  <h2 class="infobox-title">Solace</h2>
 
   <img
     class="infobox-image"
-    src="../../assets/site_internal/entity_renders/Xhase_render.png"
-    alt="Xhase character"
+    src="../../page_assets/entity_renders/Solace_render.png"
+    alt="Solace character"
 >
 
   <div class="infobox-description">
-    "Do you know what it feels like to be hated?"
+    N/A
   </div>
 
   <div class="infobox-section">
@@ -33,7 +33,7 @@ status: WIP
   <table class="infobox-table">
     <tr>
       <th>Appearance</th>
-      <td>Floor 19</td>
+      <td>Floor 20</td>
     </tr>
     <tr>
       <th>Class</th>
@@ -41,7 +41,7 @@ status: WIP
     </tr>
     <tr>
       <th>Enemy Rating</th>
-      <td>4 - Dangerous</td>
+      <td>3 - EXCERCISE CAUTION</td>
     </tr>
     <tr>
       <th>Date of corruption</th>
@@ -62,16 +62,4 @@ status: WIP
 
 </aside>
 
-## Description
-
-## Gameplay
-
-## Lorebook Entry
-
-## Death Messages (?)
-
-## Gallery
-
-## Trivia
-
-## References
+## Origin

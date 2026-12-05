@@ -6,24 +6,24 @@ extra:
 status: WIP
 ---
 
-<meta name="page-theme" content="blaster">
-<div data-page-theme="blaster"></div>
+<meta name="page-theme" content="soleil">
+<div data-page-theme="soleil"></div>
 
 !!! pagewip "WIP Page"
     **This page is marked as Work In Progress, meaning that changes may happen to this page every once in a while and that content may not be final.**
 
 <aside class="character-infobox">
 
-  <h2 class="infobox-title">Blaster</h2>
+  <h2 class="infobox-title">Soleil</h2>
 
   <img
     class="infobox-image"
-    src="../../assets/site_internal/entity_renders/Blaster_render.png"
-    alt="Blaster character"
+    src="../../page_assets/entity_renders/Soleil_render.png"
+    alt="Soleil character"
 >
 
   <div class="infobox-description">
-    N/A
+    "Face me."
   </div>
 
   <div class="infobox-section">
@@ -33,15 +33,15 @@ status: WIP
   <table class="infobox-table">
     <tr>
       <th>Appearance</th>
-      <td>Floor 13</td>
+      <td>Floor 20</td>
     </tr>
     <tr>
       <th>Class</th>
-      <td>Subject - Hostile</td>
+      <td>??? - Hostile</td>
     </tr>
     <tr>
       <th>Enemy Rating</th>
-      <td>3 - EXCERCISE CAUTION</td>
+      <td>???</td>
     </tr>
     <tr>
       <th>Date of corruption</th>

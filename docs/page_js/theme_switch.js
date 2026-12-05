@@ -20,7 +20,7 @@ document$.subscribe(function () {
     }
 
     // Resolve the theme stylesheet
-    const siteRoot = new URL("../../../", document.baseURI);
+    const siteRoot = new URL("../../../../", document.baseURI);
 
     const themeURL = new URL(
         `stylesheets/page_themes/entity_themes/${theme}_theme.css`,

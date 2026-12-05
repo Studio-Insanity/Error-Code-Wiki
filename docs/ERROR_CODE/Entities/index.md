@@ -1,9 +1,9 @@
 ---
+title: Overview
 hide:
   - footer
 site_description: >-
   The entities you can find in the game
-title: Entities
 ---
 
 <!-- <meta name="page_locked" content="true"> Lock the page :3 -->

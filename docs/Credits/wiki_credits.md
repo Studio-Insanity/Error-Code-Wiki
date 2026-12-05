@@ -16,3 +16,4 @@ This page lists all people who have contributed to the wiki in some kind of way.
   - mystycyl - Creation of the [Xhase page background](https://discord.com/channels/1093573217194627075/1100815057341907005/1473506539770875917)
 ## HTML, CSS, Etc
   - roxyzzstars - Character info display, several page designs
+  - itzalexshimmer - Improving wiki navigation and giving design ideas
