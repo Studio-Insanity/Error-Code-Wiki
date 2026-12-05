@@ -9,8 +9,8 @@ extra_css = ["stylesheets/extra.css", "stylesheets/admonitions.css"]
 
 nav = [
   { "Main Page" = [
-    "Error_Code_Wiki/index.md",
-    "Error_Code_Wiki/contribution.md",
+    "index.md",
+    "contribution.md",
   ] },
   { "Entities" = [
     "Entities/index.md",

@@ -118,7 +118,7 @@ Entity Info Boxes can be used to give a quick overview over an Entity in the gam
 
   <img
     class="infobox-image"
-    src="../../assets/site_internal/please_stop.png"
+    src="../assets/site_internal/please_stop.png"
     alt="Blaster please stop and release me already please"
   >
 
