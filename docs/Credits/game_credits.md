@@ -8,7 +8,7 @@ hide:
 
 This page is for listing the people that have contributed to our projects. The following projects are currently publicly available **and** actively being worked on.
 
-## Error_Code
+## ERROR_CODE
 
 === "Scripters"
     - sillykitr
