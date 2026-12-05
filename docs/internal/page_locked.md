@@ -1,8 +1,7 @@
 ---
 hide:
   - footer
-site_description: >- 
-  Locked page.
+description: Locked page.
 ---
 
 # Page locked

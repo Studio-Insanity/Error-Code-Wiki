@@ -1,8 +1,7 @@
 ---
 hide:
   - footer
-site_description: >-
-  How did you find this page???
+description: How did you find this page???
 ---
 
 # Roxy
